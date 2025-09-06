@@ -42,8 +42,8 @@ async def _():
 
             return new_url
 
-        import micropip
-        await micropip.install("xdsl @ " + get_url() + "/xdsl-0.0.0-py3-none-any.whl")
+#         import micropip
+#         await micropip.install("xdsl @ " + get_url() + "/xdsl-0.0.0-py3-none-any.whl")
 
     from xdsl.printer import Printer
     return Printer, mo
